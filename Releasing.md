@@ -1,4 +1,5 @@
-# Mac OSX
+#Shipping binaries
+## Mac OSX
 
 1. Create .app bundle with binaries and dependencies:
 
