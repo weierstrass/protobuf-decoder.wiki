@@ -4,8 +4,7 @@ Below follow some simple steps for creating shippable releases for the different
 ## Mac OSX
 
 1. Create .app bundle with binaries and dependencies:
-
-   `protobuf-decoder$ cmake -DCMAKE_BUILD_TYPE=Release . && make install`
+`protobuf-decoder$ cmake -DCMAKE_BUILD_TYPE=Release . && make install`
 
 2. Create a DMG with for instance disk utility.
 
