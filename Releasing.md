@@ -1,5 +1,5 @@
 #Shipping binaries
-Below follow the procedure for creating shippable releases for the different supported platforms.
+Below follow some simple steps for creating shippable releases for the different supported platforms.
 ## Mac OSX
 
 1. Create .app bundle with binaries and dependencies:
