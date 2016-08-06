@@ -12,6 +12,6 @@ Below follow some simple steps for creating shippable releases for the different
 ## Linux
 1. Create .deb package:
 
-`protobuf-decoder$ cmake -DCMAKE_INSTALL_PREFIX=/usr/bin -DCMAKE_BUILD_TYPE=Release . && cpack -G DEB`
+   `protobuf-decoder$ cmake -DCMAKE_INSTALL_PREFIX=/usr/bin -DCMAKE_BUILD_TYPE=Release . && cpack -G DEB`
 
 **Note:** There is currently a bug in cmake < 3.3 which will trigger a permission warning when installing .deb with aptitude.
