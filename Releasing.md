@@ -1,9 +1,14 @@
 #Shipping binaries
 Below follow some simple steps for creating shippable releases for the different supported platforms.
+
 ## Mac OSX
 
 1. Create .app bundle with binaries and dependencies:
 
-   `$ cmake -DCMAKE_BUILD_TYPE=Release . && make install`
+   `protobuf-decoder$ cmake -DCMAKE_BUILD_TYPE=Release . && make install`
 
 2. Create a DMG with for instance disk utility.
+
+## Linux
+1. Create .deb package:
+`protobuf-decoder$ cmake -DCMAKE_INSTALL_PREFIX=/usr/bin -DCMAKE_BUILD_TYPE=Release . && cpack -G DEB`
