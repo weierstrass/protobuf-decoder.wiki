@@ -1,5 +1,4 @@
 ![Alt text](http://g.gravizo.com/g?
-
 class Derived2 extends Intermediate{}
 )
 
