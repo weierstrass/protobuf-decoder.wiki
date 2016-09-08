@@ -1,6 +1,10 @@
 ![Alt text](http://g.gravizo.com/g?
 @startuml;
 interface BaseInterface;
+class Base;
+class Intermediate;
+class Derived1;
+class Derived2;
 @enduml;
 )
 
