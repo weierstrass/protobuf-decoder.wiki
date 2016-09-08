@@ -3,7 +3,6 @@ abstract interface BaseInterface{
         public  void getCounter%28%29;
 }
 
-
 class Base implements BaseInterface{}
 
 class Intermediate extends Base{}
