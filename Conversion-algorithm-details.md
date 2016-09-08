@@ -1,3 +1,21 @@
+![Alt text](http://g.gravizo.com/g?
+  digraph G {
+    aize ="4,4";
+    main [shape=box];
+    main -> parse [weight=8];
+    parse -> execute;
+    main -> init [style=dotted];
+    main -> cleanup;
+    execute -> { make_string; printf}
+    init -> make_string;
+    edge [color=red];
+    main -> printf [style=bold,label="100 times"];
+    make_string [label="make a string"];
+    node [shape=box,style=filled,color=".7 .3 1.0"];
+    execute -> compare;
+  }
+)
+
 # Virtual constructor pattern
 The base in the algorithm creation design is the virtual constructor pattern. It is a very useful pattern in C++ where you do not know the concrete type of the class you want to create. In our case the user chooses an algorithm name in the GUI list and the converter is expected to create an algorithm object from this name. This is realized using the virtual constructor pattern, let's take a look at the most basic case of this pattern.
 
