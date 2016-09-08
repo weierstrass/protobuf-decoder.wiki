@@ -1,5 +1,20 @@
 ![Alt text](http://g.gravizo.com/g?
-class Structural{}
+/**
+*@opt all
+*/
+abstract interface BaseInterface{
+        public  void getCounter%28%29;
+}
+
+
+class Base implements BaseInterface{}
+
+class Intermediate extends Base{}
+
+class Derived1 extends Intermediate{}
+
+class Derived2 extends Intermediate{}
+
 )
 
 # Virtual constructor pattern
