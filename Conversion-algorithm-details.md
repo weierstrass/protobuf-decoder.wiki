@@ -154,6 +154,7 @@ int main()
 }
 ```
 
+We see now that the Base class is completely generic and will never have to be modified again :). New Derived classes can be added and they just have to register themselves using the exemplar. However we see that there is quite some boilerplate code that is always the same in the derived classes. If you noticed in the algorithm implementation in this project you do not have to add this boilerplate. How to get around this is described in the next section.
 
 
 
