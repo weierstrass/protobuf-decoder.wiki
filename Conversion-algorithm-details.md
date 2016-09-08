@@ -1,7 +1,4 @@
 ![Alt text](http://g.gravizo.com/g?
-/**
-*@opt all
-*/
 abstract interface BaseInterface{
         public  void getCounter%28%29;
 }
