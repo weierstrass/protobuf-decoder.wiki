@@ -1,9 +1,7 @@
 ![Alt text](http://g.gravizo.com/g?
-abstract interface BaseInterface{}
-class Base implements BaseInterface{}
-class Intermediate extends Base{}
-class Derived1 extends Intermediate{}
-class Derived2 extends Intermediate{}
+@startuml;
+interface BaseInterface;
+@enduml;
 )
 
 # Virtual constructor pattern
