@@ -1,7 +1,5 @@
 ![Alt text](http://g.gravizo.com/g?
-abstract interface BaseInterface{
-        public  void getCounter%28%29;
-}
+abstract interface BaseInterface{}
 
 class Base implements BaseInterface{}
 
