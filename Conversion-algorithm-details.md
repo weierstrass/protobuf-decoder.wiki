@@ -60,13 +60,15 @@ To achieve this we use a static exemplar of each derived class that is mapped to
 struct Base
 {
   virtual ~Base(){}
+
+  Base(const std::string& key);
   
   // Interface for children
   virtual void action() = 0;
   
   // Creation function to be implemented
   // by derived classes.
-  virtual void create() = 0
+  virtual Base* create() = 0;
 
   // Decides which child class to create
   // from the key used. This is the actual
@@ -78,30 +80,57 @@ private:
 
 };
 
+Base::Base(const std::string& key)
+{
+  exemplars[key] = this; // Register exemplar of derived class.
+}
+
 Base* Base::Create(const std::string* key)
 {
-  if (key == "something")
+  if (exemplars.find(iKey) != exemplars.end())
   {
-    return new Derived1();
+    return exemplars[key]->create();
   }
-  return new Derived2();
-  
+  return 0;
 {
 
 struct Derived1
 {
   virtual ~Derived1(){}
 
+  // Creation function for Derived1.
+  virtual Base* create();
+
   // Action implementation for Derived1.
   virtual void action();
+
+  static std::string key;
+}
+
+Base* Derived1::create()
+{
+  return new Derived1();
 }
 
 struct Derived2
 {
   virtual ~Derived2(){}
 
+  // Creation function for Derived2.
+  virtual Base* create();
+
   // Action implementation for Derived2.
   virtual void action();
+
+  static std::string key;
+
+private:
+  static Derived2 _exemplar;
+}
+
+Base* Derived2::create()
+{
+  return new Derived2();
 }
 
 int main()
