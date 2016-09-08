@@ -1,5 +1,5 @@
 #Shipping binaries
-Below follow some simple steps for creating shippable releases for the different supported platforms.
+Below follow some simple steps for creating shippable releases for the different supported platforms. This page is meant for the maintainer.
 
 ## Mac OSX
 
