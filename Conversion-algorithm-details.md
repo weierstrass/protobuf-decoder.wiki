@@ -95,7 +95,9 @@ Base* Base::Create(const std::string* key)
 {
 
 struct Derived1
-{
+{  
+  // Constructor used for registration of exemplar.
+  Derived1(const std::string& key) : Base(key) {}
   virtual ~Derived1(){}
 
   // Creation function for Derived1.
@@ -105,7 +107,12 @@ struct Derived1
   virtual void action();
 
   static std::string key;
+
+private:
+  static Derived1 _exemplar;
 }
+
+Derived1 Derived1::_exemplar("something");
 
 Base* Derived1::create()
 {
@@ -114,6 +121,8 @@ Base* Derived1::create()
 
 struct Derived2
 {
+  // Constructor used for registration of exemplar.
+  Derived2(const std::string& key) : Base(key) {}
   virtual ~Derived2(){}
 
   // Creation function for Derived2.
@@ -127,6 +136,8 @@ struct Derived2
 private:
   static Derived2 _exemplar;
 }
+
+Derived2 Derived2::_exemplar("something else");
 
 Base* Derived2::create()
 {
