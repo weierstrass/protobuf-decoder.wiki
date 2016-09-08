@@ -5,6 +5,11 @@ class Base;
 class Intermediate;
 class Derived1;
 class Derived2;
+
+BaseInterface <|-- Base;
+Base <|-- Intermediate;
+Intermediate <|-- Derived1;
+Intermediate <|-- Derived2;
 @enduml;
 )
 
