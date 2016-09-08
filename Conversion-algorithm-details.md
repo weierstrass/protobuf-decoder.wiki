@@ -14,7 +14,6 @@ class Intermediate extends Base{}
 class Derived1 extends Intermediate{}
 
 class Derived2 extends Intermediate{}
-
 )
 
 # Virtual constructor pattern
